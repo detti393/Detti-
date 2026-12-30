@@ -9,7 +9,8 @@
 | `p2/` | Hilti-Passat gegen Airbus A380 |
 | `p3/` | Silvester-Raclette, erste Fassung und Fassung ohne Stimmen |
 | `p4/` | Silvester – Das Raclette hebt ab |
-| `nj/` | Silvester – 2 Minuten bis Mitternacht |
+| `nj/` | Silvester – 2 Minuten bis Mitternacht, erste Fassung |
+| `nj2/` | Silvester – 2 Minuten bis Mitternacht, aktuelle Fassung mit neuen Stimmen und neuer Musik (`stimme.py`, `musik.py`, `mkn2.py`, `rendern2.py`) |
 
 Fertige Videos: Hiltino, A380, Staubsauger und Silvester-Mitternacht liegen in `videos/`, Döner, Blitzer und Raclette im Zweig `tiktok`.
 
