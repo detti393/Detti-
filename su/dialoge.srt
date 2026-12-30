@@ -1,0 +1,59 @@
+1
+00:00:00,040 --> 00:00:00,604
+Lauf weg!
+
+2
+00:00:00,684 --> 00:00:01,825
+Der Staubsauger kommt!
+
+3
+00:00:01,945 --> 00:00:02,872
+Der saugt alles ein!
+
+4
+00:00:03,073 --> 00:00:04,453
+Schnell! Zieh den Stecker!
+
+5
+00:00:05,402 --> 00:00:05,904
+Aua! Lego!
+
+6
+00:00:06,254 --> 00:00:07,591
+Hilfe! Der saugt mich ein!
+
+7
+00:00:07,891 --> 00:00:08,658
+Meine Hose!
+
+8
+00:00:08,778 --> 00:00:09,620
+Halt dich fest!
+
+9
+00:00:10,270 --> 00:00:11,211
+Schnell, steig ein!
+
+10
+00:00:11,581 --> 00:00:12,879
+Schneller! Schneller!
+
+11
+00:00:14,729 --> 00:00:15,611
+Ziehen! Fester!
+
+12
+00:00:15,711 --> 00:00:16,474
+Ich kann nicht mehr!
+
+13
+00:00:18,574 --> 00:00:19,111
+Geschafft!
+
+14
+00:00:19,911 --> 00:00:21,355
+Wer hat den Stecker gezogen?
+
+15
+00:00:22,254 --> 00:00:23,738
+Oh nein! Nicht schon wieder!

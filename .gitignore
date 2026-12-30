@@ -1,0 +1,9 @@
+node_modules/
+vo/
+tts/
+seg*/
+mix*.wav
+__pycache__/
+.env*
+*.key
+*.pem

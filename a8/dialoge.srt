@@ -1,0 +1,67 @@
+1
+00:00:00,640 --> 00:00:01,819
+Der Blitzer hat gekündigt!
+
+2
+00:00:02,119 --> 00:00:03,301
+Was war das denn?!
+
+3
+00:00:03,401 --> 00:00:05,393
+Außendienst. Freitag, fünfzehn Uhr.
+
+4
+00:00:06,333 --> 00:00:07,684
+Der hat uns doch gerade überholt?!
+
+5
+00:00:07,744 --> 00:00:08,879
+Der hat dich überrundet.
+
+6
+00:00:09,239 --> 00:00:11,976
+Ja Chef, bin gleich da! Steh bisschen im Verkehr!
+
+7
+00:00:13,076 --> 00:00:14,113
+Fahren Sie rechts ran!
+
+8
+00:00:14,233 --> 00:00:16,218
+Rechts? Ich bin doch nicht im Urlaub!
+
+9
+00:00:18,069 --> 00:00:19,482
+Sehr sauberes Einfädeln.
+
+10
+00:00:20,812 --> 00:00:22,538
+Tower, wir werden von einem Kombi bedrängt!
+
+11
+00:00:22,598 --> 00:00:23,250
+Ist er rot?
+
+12
+00:00:23,410 --> 00:00:23,748
+Ja.
+
+13
+00:00:23,888 --> 00:00:25,044
+Dann lassen Sie ihn vorbei.
+
+14
+00:00:27,074 --> 00:00:28,455
+So! Wo soll ich bohren?
+
+15
+00:00:28,556 --> 00:00:30,156
+Kollege, der Termin ist morgen.
+
+16
+00:00:31,225 --> 00:00:32,470
+Dann hab ich ja noch Zeit.
+
+17
+00:00:33,761 --> 00:00:35,646
+So! Der hält jetzt garantiert.
