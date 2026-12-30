@@ -5,8 +5,13 @@
 | `dn/` | LAUF! Der Riesen-Döner kommt |
 | `a8/` | Fahrprüfung auf der A8 – Der Blitzer hat aufgegeben |
 | `su/` | Der böse Staubsauger |
+| `p1/` | Hiltino vs. Passatino |
+| `p2/` | Hilti-Passat gegen Airbus A380 |
+| `p3/` | Silvester-Raclette, erste Fassung und Fassung ohne Stimmen |
+| `p4/` | Silvester – Das Raclette hebt ab |
+| `nj/` | Silvester – 2 Minuten bis Mitternacht |
 
-Die fertigen Videos liegen nicht hier, sondern im Zweig `tiktok`, soweit sie dort schon hochgeladen sind.
+Fertige Videos: Hiltino, A380, Staubsauger und Silvester-Mitternacht liegen in `videos/`, Döner, Blitzer und Raclette im Zweig `tiktok`.
 
 ## In jedem Ordner
 
@@ -17,7 +22,7 @@ Die fertigen Videos liegen nicht hier, sondern im Zweig `tiktok`, soweit sie dor
 - `tts.py`: Sprachaufnahmen, `tl.py`: Zeitplan, `audio.py`: Musik, Effekte und Mischung
 - `web/`: fertig zusammengesetzte Szene (`main.js`), Baukasten (`kit.js`), Zeitplan (`tl.json`)
 
-`p2/` und `audio.py` im Hauptordner enthalten gemeinsame Teile, die alle drei Videos benutzen.
+`p2/web/main.js`, `p2/tl.py` und `audio.py` im Hauptordner enthalten gemeinsame Teile, auf denen die meisten Videos aufbauen. `nj/` benutzt außerdem `a8/` und `p3/`. In `p1/` und `p2/` stecken Szenen und Untertitel direkt in `web/main.js`.
 
 ## Bilder neu rendern
 
@@ -34,6 +39,9 @@ Alle Befehle im Hauptordner starten. Nötig sind Node, Python mit Playwright (Ch
 | Blitzer | `mka.py` | `rendera.py` | 8128 | `seg8/` |
 | Döner | `mkd.py` | `renderd.py` | 8129 | `seg9/` |
 | Staubsauger | `mks.py` | `renders.py` | 8130 | `seg10/` |
+| Silvester-Mitternacht | `mkn.py` | `rendern.py` | 8131 | `seg11/` |
+
+Port und Ausgabeordner der älteren Videos stehen in `render2.py` bis `render5.py`. `p1/` hat ein eigenes `render.py`.
 
 ## Nicht enthalten
 
