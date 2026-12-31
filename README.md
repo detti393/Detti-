@@ -5,6 +5,8 @@
 | `dn/` | LAUF! Der Riesen-Döner kommt |
 | `a8/` | Fahrprüfung auf der A8 – Der Blitzer hat aufgegeben |
 | `su/` | Der böse Staubsauger |
+| `a9/` | Fahrprüfung auf der A8, kurze Fassung „Schafft er den Termin?“ (`mk9.py`, `render9.py`) |
+| `tv/` | Hilti-Passat beim TÜV (`mkt.py`, `rendert.py`) |
 | `p1/` | Hiltino vs. Passatino |
 | `p2/` | Hilti-Passat gegen Airbus A380 |
 | `p3/` | Silvester-Raclette, erste Fassung und Fassung ohne Stimmen |

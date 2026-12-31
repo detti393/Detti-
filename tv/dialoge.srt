@@ -1,0 +1,43 @@
+1
+00:00:00,090 --> 00:00:01,595
+Da ist ja gar kein Motor drin!
+
+2
+00:00:01,815 --> 00:00:03,219
+Der fährt aus Überzeugung.
+
+3
+00:00:03,499 --> 00:00:04,819
+Und wie viele Kilometer hat er?
+
+4
+00:00:05,470 --> 00:00:05,891
+Alle.
+
+5
+00:00:06,291 --> 00:00:07,392
+Dann bremsen Sie mal!
+
+6
+00:00:07,492 --> 00:00:08,757
+Bremsen? Ich hab Termin!
+
+7
+00:00:11,987 --> 00:00:13,450
+Hat uns der TÜV gerade überholt?!
+
+8
+00:00:13,730 --> 00:00:15,155
+Der macht jetzt Hausbesuche.
+
+9
+00:00:16,475 --> 00:00:17,209
+Durchgefallen!
+
+10
+00:00:17,309 --> 00:00:18,603
+Was?! Wieso das denn?!
+
+11
+00:00:19,073 --> 00:00:20,272
+Das Wischwasser ist leer.
