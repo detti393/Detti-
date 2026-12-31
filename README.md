@@ -49,3 +49,10 @@ Port und Ausgabeordner der älteren Videos stehen in `render2.py` bis `render5.p
 ## Nicht enthalten
 
 Stimmaufnahmen und Sprachmodelle (Supertonic 3 und Whisper über sherpa-onnx). `tl.py` und `audio.py` brauchen die Aufnahmen in `<ordner>/vo/`. Sie entstehen mit `tts.py`, wenn die Modelle unter `tts/` liegen.
+
+## Echte Klänge (ab `a9/` und `tv/`)
+
+`musik2.py` und `audio3.py` benutzen fremde, frei nutzbare Aufnahmen, die hier nicht mit abgelegt sind. Sie gehören entpackt nach `snd/x_<paket>/`:
+
+- Instrumente: GeneralUser GS (npm `generaluser`), abgespielt mit `spessasynth_core`
+- Geräusche, CC0: npm `game-sound-effects`, `@fastmotion/sfx`, `media-cut-workbench-sounds-sfx`
