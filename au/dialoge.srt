@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,654
+Wir kommen nicht durch! Die ganze Straße brennt!
+
+2
+00:00:02,754 --> 00:00:03,998
+Hilfe! Ich bin hier oben!
+
+3
+00:00:04,098 --> 00:00:05,040
+Sofort in Deckung!
+
+4
+00:00:05,340 --> 00:00:06,635
+Da oben ist noch jemand!
+
+5
+00:00:06,935 --> 00:00:08,910
+Moment. Was ist das für ein Licht?
+
+6
+00:00:10,210 --> 00:00:11,551
+Ich hab da oben einen Termin.
+
+7
+00:00:13,751 --> 00:00:15,697
+Der Weg ist frei! Los, los, los!
+
+8
+00:00:17,546 --> 00:00:18,528
+Danke! Wer bist du?
+
+9
+00:00:19,079 --> 00:00:19,940
+Außendienst.
