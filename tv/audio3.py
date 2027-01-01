@@ -72,8 +72,8 @@ S_('page_turn-1',S['N']+.05,.35)
 S_('crickets-1',S['O']+.1,.35,1.,1.4,.3);S_('impactGeneric_light_000',S['O']+.86,.8);S_('drip-2',S['O']+1.1,.6);S_('drip-3',S['O']+1.36,.6)
 ST2=[(M2.rim(),en('g1')+.04,1.),(M2.fail(),S['O']+.36,1.)]
 ST={}
-seg_=[(0,S['B']+.05,1),(S['C'],S['D'],1),(S['E'],S['F'],1),(S['F'],S['G'],2),(S['G'],S['I'],3),(S['I'],S['J']-.02,1),(S['K'],S['L'],2),(S['M'],S['N']-.05,1)]
-bl=[(0,S['B']+.05),(S['C'],S['D']),(S['E'],S['I']+0),(S['I'],S['J']-.02),(S['K'],S['L']),(S['M'],S['N']-.05)]
+seg_=[(0,S['F'],1),(S['F'],S['G'],2),(S['G'],S['I'],3),(S['I'],S['K'],1),(S['K'],S['L'],2),(S['L'],S['O']+.3,1)]  # Musik laeuft immer durch
+bl=[(0,S['O']+.3)]
 ML=np.zeros(N);MR=np.zeros(N)
 def stufe(t):
     for x,y,z in seg_:
@@ -85,6 +85,9 @@ def bl_(n,d,t,g=1.):
     x=MU.brass(MU.A(n),d,g)+.6*MU.brass(MU.A(n-12),d,g);i=int(t*sr);x=x[:max(0,N-i)];ML[i:i+len(x)]+=x;MR[i:i+len(x)]+=x
 for z_,t_,g_2 in ST2:
     i_=int(t_*sr);z_=z_[:max(0,N-i_)];ML[i_:i_+len(z_)]+=z_[:,0]*g_2;MR[i_:i_+len(z_)]+=z_[:,1]*g_2
+from scipy.ndimage import uniform_filter1d
+_u=lambda x:uniform_filter1d(x,int(.6*sr))
+_q=np.sqrt(np.maximum(1e-12,_u(ML**2+MR**2)));_g=np.maximum(0,_u(np.clip(.3/_q,1,3.)));ML*=_g;MR*=_g
 def ec(x,wet,dec):
     ir=bp(nz(.35)*np.exp(-tt(.35)*dec),300,4500);w=fftconvolve(x,ir);w*=np.sqrt((x**2).mean())/np.sqrt((w**2).mean());return np.concatenate([x,np.zeros(len(w)-len(x))])+w*wet
 for k,(t,_) in T.items():
@@ -93,7 +96,7 @@ for k,(t,_) in T.items():
 e=np.sqrt(np.maximum(0,lp(vo**2,5)));e=np.minimum(1,e/.09)
 for a_ in range(1):
     k_=int(.05*sr);e=np.maximum(e,np.concatenate([e[k_:],np.zeros(k_)]))
-dm=1-.66*e;df=1-.62*e
+dm=1-.42*e;df=1-.62*e
 from scipy.signal import sosfiltfilt
 mk=lambda x:x-.35*e*bp(x,900,4200)
 w=.12*hp(fx,1500)*df
