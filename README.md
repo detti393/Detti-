@@ -10,6 +10,7 @@
 | `be/` | Silvester in Berlin – Warum jagen sie ihn? (`mkb.py`, `renderb.py`) |
 | `bo/` | Polizei jagt Böller – Wann geht er hoch? (`mkbo.py`, `renderbo.py`) |
 | `au/` | Ausnahmezustand – Kommt die Feuerwehr durch? (`mkau.py`, `renderau.py`, Musik: `musik3.py`) |
+| `kl/` | Klo im Weltall – Wie baut man das? (`renderkl.py`, Ton: `kl/ton.py`, Stimmen schneiden: `stimme11.py`) |
 | `p1/` | Hiltino vs. Passatino |
 | `p2/` | Hilti-Passat gegen Airbus A380 |
 | `p3/` | Silvester-Raclette, erste Fassung und Fassung ohne Stimmen |
