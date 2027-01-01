@@ -1,0 +1,47 @@
+1
+00:00:00,080 --> 00:00:01,825
+Halt! Stehen bleiben, Böller!
+
+2
+00:00:01,925 --> 00:00:03,203
+Ich hab doch ein Prüfzeichen!
+
+3
+00:00:03,303 --> 00:00:04,333
+Deine Zündschnur brennt!
+
+4
+00:00:04,394 --> 00:00:05,333
+Deshalb renn ich ja!
+
+5
+00:00:05,453 --> 00:00:06,616
+War das gerade ein Böller?!
+
+6
+00:00:06,836 --> 00:00:08,323
+Mit sehr kurzer Zündschnur.
+
+7
+00:00:08,723 --> 00:00:11,037
+Steig ein! Ich kenn eine Abkürzung!
+
+8
+00:00:11,137 --> 00:00:11,881
+Nicht ins Auto!
+
+9
+00:00:12,111 --> 00:00:12,673
+Wie lange noch?!
+
+10
+00:00:12,773 --> 00:00:13,638
+Drei Sekunden!
+
+11
+00:00:17,238 --> 00:00:18,269
+Puh. Das war knapp.
+
+12
+00:00:18,669 --> 00:00:20,430
+Mein Termin ist ins Wasser gefallen.

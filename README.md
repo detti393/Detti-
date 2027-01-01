@@ -8,6 +8,7 @@
 | `a9/` | Fahrprüfung auf der A8, kurze Fassung „Schafft er den Termin?“ (`mk9.py`, `render9.py`) |
 | `tv/` | Hilti-Passat beim TÜV (`mkt.py`, `rendert.py`) |
 | `be/` | Silvester in Berlin – Warum jagen sie ihn? (`mkb.py`, `renderb.py`) |
+| `bo/` | Polizei jagt Böller – Wann geht er hoch? (`mkbo.py`, `renderbo.py`) |
 | `p1/` | Hiltino vs. Passatino |
 | `p2/` | Hilti-Passat gegen Airbus A380 |
 | `p3/` | Silvester-Raclette, erste Fassung und Fassung ohne Stimmen |

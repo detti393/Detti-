@@ -3,7 +3,7 @@ import sys;sys.path.insert(0,'.')
 from cand import *
 from fractions import Fraction
 from scipy.signal import resample_poly,butter,sosfilt,sosfiltfilt
-FIG=dict(l=(1,1.05),j=(5,.95),g=(9,.93),p=(6,1.0),f=(2,1.03),o=(9,.96),b=(8,1.0),t=(8,.97))
+FIG=dict(l=(1,1.05),j=(5,.95),g=(9,.93),p=(6,1.0),f=(2,1.03),o=(9,.96),b=(8,1.0),t=(8,.97),x=(7,1.2))
 def trim(x):
     i=np.where(abs(x)>.012*abs(x).max())[0];x=x[max(0,i[0]-600):i[-1]+4200].copy();x[:240]*=np.linspace(0,1,240);x[-2800:]*=np.linspace(1,0,2800)**.8;return x
 def klang(x):
