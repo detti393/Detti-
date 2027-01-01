@@ -51,8 +51,12 @@ S_('spray-1',S['J'],.8,1.,1.5,.3);S_('water_flow-1',S['J'],.5,1.,1.6,.4);S_('his
 S_('cinematic-drum-big',en('j2')+.06,1.,1.,1.6);S_('034-explosion',en('j2')+.06,.25)
 S_('firework-2',S['M']+.2,.28,1.,1.,.3);S_('firework-4',S['M']+.6,.25,1.,.9,.3);S_('car_start-1',S['M']-.1,.3,1.3,1.)
 import musik3 as M3
-d_=M3.drama(S['END'],[(0,S['C'],'druck'),(S['C'],en('p1')-.02,'druck'),(S['D'],S['E'],'druck'),(S['E'],S['F'],'warten'),(S['F'],h,'held'),(h+.55,S['J']+.9,'voll'),(S['K'],S['L']-.05,'sanft'),(en('j2')+.06,S['END']-.15,'voll')])
+from scipy.ndimage import uniform_filter1d
+sosfiltfilt_=lambda x:uniform_filter1d(x,int(.6*sr))
+d_=M3.drama(S['END'],[(0,S['C'],'druck'),(S['C'],en('p1')-.02,'druck'),(S['D'],S['E'],'druck'),(S['E'],S['F'],'warten'),(S['F'],h,'held'),(h+.55,S['J']+.9,'voll'),(S['J']+.9,en('j2')+.06,'sanft'),(en('j2')+.06,S['END']-.15,'voll')])
 ML=np.zeros(N);MR=np.zeros(N);n_=min(N,len(d_));ML[:n_]=d_[:n_,0]*2.6;MR[:n_]=d_[:n_,1]*2.6
+# Musik laeuft immer: leise Stellen sanft anheben (max. 14 dB)
+_q=np.sqrt(np.maximum(1e-12,sosfiltfilt_(ML**2+MR**2)));_g=np.clip(.3/_q,1,5.);_g=np.maximum(0,sosfiltfilt_(_g));ML*=_g;MR*=_g
 seg_=[(0,S['C'],0),(S['E'],S['F'],0),(S['F'],h,0),(h+.55,S['J'],0),(S['K'],S['L'],0),(S['M'],S['END'],0)]
 def ec(x,wet,dec):
     ir=bp(nz(.35)*np.exp(-tt(.35)*dec),300,4500);w=fftconvolve(x,ir);w*=np.sqrt((x**2).mean())/np.sqrt((w**2).mean());return np.concatenate([x,np.zeros(len(w)-len(x))])+w*wet
@@ -62,7 +66,7 @@ for k,(t,_) in T.items():
 e=np.sqrt(np.maximum(0,lp(vo**2,5)));e=np.minimum(1,e/.09)
 for a_ in range(1):
     k_=int(.05*sr);e=np.maximum(e,np.concatenate([e[k_:],np.zeros(k_)]))
-dm=1-.66*e;df=1-.62*e
+dm=1-.42*e;df=1-.62*e
 from scipy.signal import sosfiltfilt
 mk=lambda x:x-.35*e*bp(x,900,4200)
 w=.12*hp(fx,1500)*df
